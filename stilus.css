@@ -10,13 +10,26 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     color: #2c3e50;
 
-    background: linear-gradient(135deg, #113f28 0%, #7b1313 50%, #2c5364 100%);
-    background-attachment: fixed;
+    background: #31465f;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
     align-items: center;
     padding: 20px;
+    position: relative;
+    isolation: isolate;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -5px;
+    z-index: -1;
+    background:
+        linear-gradient(rgba(13, 28, 48, 0.2), rgba(13, 28, 48, 0.2)),
+        url("havas-teli-taj-hazikoval-hatterkep-9728.jpg") center / cover no-repeat;
+    filter: blur(3px);
+    transform: scale(1.02);
 }
 
 
